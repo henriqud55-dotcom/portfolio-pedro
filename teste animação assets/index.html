@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ed">
+  <title>Asterisco líquido 3D</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f2ed;
+      color: #24211f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 280px;
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+    }
+
+    main {
+      width: min(100%, 560px);
+      display: grid;
+      justify-items: center;
+      gap: 18px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.4rem, 5vw, 2rem);
+      letter-spacing: -0.04em;
+    }
+
+    p {
+      max-width: 36ch;
+      margin: 0;
+      color: #625c57;
+      line-height: 1.6;
+    }
+
+    [data-asterisco-3d] {
+      position: relative;
+      width: min(72vw, 360px);
+      aspect-ratio: 1;
+      isolation: isolate;
+    }
+
+    [data-asterisco-3d] canvas,
+    .fallback {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    [data-asterisco-3d] canvas {
+      z-index: 1;
+      display: block;
+    }
+
+    .fallback {
+      display: block;
+      transition: opacity 180ms ease;
+    }
+
+    .fallback img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    [data-asterisco-3d].pronto .fallback {
+      opacity: 0;
+    }
+
+    .nota {
+      font-size: 0.875rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Asterisco líquido 3D</h1>
+    <p>Uma forma em duas camadas, com volume, luz suave e movimento orgânico. Mova o cursor para interagir.</p>
+    <div data-asterisco-3d role="img" aria-label="Asterisco laranja com contorno claro em animação 3D">
+      <picture class="fallback">
+        <source media="(prefers-reduced-motion: reduce)" srcset="./asterisco-estatico.svg">
+        <img src="./asterisco-estatico.svg" alt="">
+      </picture>
+    </div>
+    <p class="nota">A animação respeita a preferência por movimento reduzido.</p>
+  </main>
+  <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+  <script src="./asterisco-3d.js"></script>
+</body>
+</html>
