@@ -37,6 +37,32 @@
     }, { threshold: .3 });
 
     titles.forEach((element) => titleObserver.observe(element));
+
+    const counters = document.querySelectorAll("[data-count]");
+    const counterObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+
+            const counter = entry.target;
+            const target = Number(counter.dataset.count);
+            const suffix = counter.textContent.trim().slice(String(target).length);
+            const startedAt = performance.now();
+            const duration = 1200;
+
+            const updateCounter = (now) => {
+                const progress = Math.min((now - startedAt) / duration, 1);
+                const easedProgress = 1 - Math.pow(1 - progress, 3);
+                counter.textContent = `${Math.round(target * easedProgress)}${suffix}`;
+
+                if (progress < 1) requestAnimationFrame(updateCounter);
+            };
+
+            requestAnimationFrame(updateCounter);
+            observer.unobserve(counter);
+        });
+    }, { threshold: .5 });
+
+    counters.forEach((counter) => counterObserver.observe(counter));
     document.documentElement.classList.add("motion-ready");
 })();
 

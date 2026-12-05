@@ -8,6 +8,7 @@
         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pedro Henrique | Designer Digital</title>
@@ -17,22 +18,29 @@
 
     <header class="caixa">
         <a class="marca" href="#inicio" aria-label="Phdesign, início">
-            <img src="./img/logo.svg" alt="">
+            <img src="./img/logo 02.svg" alt="">
         </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav id="menu" aria-label="navegação principal">
-            <a class="ativo" href="#inicio">Inicio</a>
-            <a href="#experiencias">Experiências</a>
-            <a href="#sobre">Sobre</a>
+            <a href="#inicio"><span class="menu-label" data-roll>Inicio</span></a>
+            <a href="#experiencias"><span class="menu-label" data-roll>Experiências</span></a>
+            <a href="#sobre"><span class="menu-label" data-roll>Sobre</span></a>
+            <a href="#freela"><span class="menu-label" data-roll>Freelas</span></a>
             <a class="btn" href="#galeria">
                 <span class="btn__label" data-roll>Ver galeria</span>
                 <span class="btn__icon" aria-hidden="true">
                     <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
                         <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                            stroke-linecap="round" stroke-linejoin="round"/>
+                            stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
-                    <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                    <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                        focusable="false">
                         <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                            stroke-linecap="round" stroke-linejoin="round"/>
+                            stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                 </span>
                 <span class="btn__shine" aria-hidden="true"></span>
@@ -51,20 +59,24 @@
                 <h1 class="hero-titulo blur-title" aria-label="Design multimídia e código">
                     <span class="peso-fino" aria-hidden="true"><span class="word" style="--i: 0">Design</span></span>
                     <strong aria-hidden="true"><span class="word" style="--i: 1">multimídia</span></strong>
-                    <span class="peso-medio" aria-hidden="true"><span class="word" style="--i: 2">e</span> <span class="word" style="--i: 3">código</span></span>
+                    <span class="peso-medio" aria-hidden="true"><span class="word" style="--i: 2">e</span> <span
+                            class="word" style="--i: 3">código</span></span>
                 </h1>
-                <p class="hero-resumo blur-in">Web designer com perfil de vibe coding: crio sites com código e IA, identidade visual, animação e edição de vídeo.</p>
+                <p class="hero-resumo blur-in">Web designer com perfil de vibe coding: crio sites com código e IA,
+                    identidade visual, animação e edição de vídeo.</p>
                 <div class="acoes">
                     <a href="#galeria" class="btn">
                         <span class="btn__label" data-roll>Ver galeria</span>
                         <span class="btn__icon" aria-hidden="true">
-                            <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                            <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                focusable="false">
                                 <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"/>
+                                    stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
-                            <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                            <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                focusable="false">
                                 <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"/>
+                                    stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </span>
                         <span class="btn__shine" aria-hidden="true"></span>
@@ -72,13 +84,15 @@
                     <a href="#sobre" class="btn">
                         <span class="btn__label" data-roll>Saiba mais</span>
                         <span class="btn__icon" aria-hidden="true">
-                            <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                            <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                focusable="false">
                                 <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"/>
+                                    stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
-                            <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                            <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                focusable="false">
                                 <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"/>
+                                    stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </span>
                         <span class="btn__shine" aria-hidden="true"></span>
@@ -94,13 +108,15 @@
                 <div class="hero-cartao">
                     <a class="hero-seta" href="#projetos" aria-label="Ver projetos">
                         <span class="btn__icon" aria-hidden="true">
-                            <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                            <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                focusable="false">
                                 <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"/>
+                                    stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
-                            <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                            <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                focusable="false">
                                 <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"/>
+                                    stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </span>
                         <span class="btn__shine" aria-hidden="true"></span>
@@ -113,10 +129,14 @@
                         <img src="./img/asterisco-estatico.svg" alt="" width="110" height="110">
                     </picture>
                 </div>
-                <svg class="hero-linha" viewBox="0 0 760 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
-                    <path class="hero-linha-conector" transform="translate(-208 0)" d="M230 100 V170 Q230 194 254 194 H300 Q324 194 324 218 V410 Q324 434 348 434 H564 Q588 434 588 458 V518"></path>
+                <svg class="hero-linha" viewBox="0 0 760 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true"
+                    focusable="false">
+                    <path class="hero-linha-conector" transform="translate(-208 0)"
+                        d="M230 100 V170 Q230 194 254 194 H300 Q324 194 324 218 V410 Q324 434 348 434 H564 Q588 434 588 458 V518">
+                    </path>
                     <path d="M0 518 H760"></path>
-                    <path class="hero-no hero-linha-conector" transform="translate(-208 0)" d="M576 518 Q588 518 588 506 Q588 518 600 518 Z" fill="var(--cor-texto)" stroke="none"></path>
+                    <path class="hero-no hero-linha-conector" transform="translate(-208 0)"
+                        d="M576 518 Q588 518 588 506 Q588 518 600 518 Z" fill="var(--cor-texto)" stroke="none"></path>
                 </svg>
             </div>
 
@@ -124,17 +144,23 @@
                 <div class="stat">
                     <div class="stat-cartao blur-in">
                         <div>
-                            <strong>5+</strong>
+                            <strong data-count="5">5+</strong>
                             <span>anos de experiência em design</span>
                         </div>
                         <div>
-                            <strong>12+</strong>
+                            <strong data-count="12">12+</strong>
                             <span>projetos para marcas e agências</span>
                         </div>
                     </div>
                 </div>
                 <div class="diferencial blur-in">
-                    <span class="icone-circulo" aria-hidden="true">✓</span>
+                    <span class="icone-circulo" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" stroke-width="1"
+                            class="bi bi-code" viewBox="0 0 16 16">
+                            <path
+                                d="M5.854 4.854a.5.5 0 1 0-.708-.708l-3.5 3.5a.5.5 0 0 0 0 .708l3.5 3.5a.5.5 0 0 0 .708-.708L2.707 8zm4.292 0a.5.5 0 0 1 .708-.708l3.5 3.5a.5.5 0 0 1 0 .708l-3.5 3.5a.5.5 0 0 1-.708-.708L13.293 8z" />
+                        </svg>
+                    </span>
                     <div>
                         <h3>Web design com vibe coding</h3>
                         <p>Do layout ao site publicado, usando código e IA para prototipar e entregar rápido.</p>
@@ -142,9 +168,17 @@
                 </div>
                 <div class="diferencial blur-in">
                     <span class="icone-circulo" aria-hidden="true">
-                        <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
-                            <path d="M3 15A12 12 0 0 1 15 3v12z" fill="currentColor"></path>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            stroke="currentColor" stroke-width="1" class="bi bi-vector-pen" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M10.646.646a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1 0 .708l-1.902 1.902-.829 3.313a1.5 1.5 0 0 1-1.024 1.073L1.254 14.746 4.358 4.4A1.5 1.5 0 0 1 5.43 3.377l3.313-.828zm-1.8 2.908-3.173.793a.5.5 0 0 0-.358.342l-2.57 8.565 8.567-2.57a.5.5 0 0 0 .34-.357l.794-3.174-3.6-3.6z" />
+                            <path fill-rule="evenodd" d="M2.832 13.228 8 9a1 1 0 1 0-1-1l-4.228 5.168-.026.086z" />
                         </svg>
+
+
+                        <!-- <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                            <path d="M3 15A12 12 0 0 1 15 3v12z" fill="currentColor"></path>
+                        </svg> -->
                     </span>
                     <div>
                         <h3>Identidade visual e movimento</h3>
@@ -154,76 +188,141 @@
             </div>
         </section>
 
+        <section class="secao-marcas caixa" aria-labelledby="marcas-titulo">
+            <span class="rotulo blur-in" id="marcas-titulo">Marcas com quem já trabalhei</span>
+            <!-- Para usar logos: troque o texto por <img src="./img/logos/claro.svg" alt="Claro"> dentro do <li>. -->
+            <div class="marquee blur-in" data-marquee data-speed="55">
+                <div class="marquee__track">
+                    <ul class="marquee__group">
+                        <li class="marquee__marca">Claro</li>
+                        <li class="marquee__marca">Embratel</li>
+                        <li class="marquee__marca">Portobello</li>
+                        <li class="marquee__marca">Cliniflex</li>
+                        <li class="marquee__marca">Selo Limão</li>
+                        <li class="marquee__marca">Arauma</li>
+                        <li class="marquee__marca">Casa Aragon</li>
+                        <li class="marquee__marca">Villa Trade</li>
+                        <li class="marquee__marca">Countryline</li>
+                        <li class="marquee__marca">Selfbuy</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
         <section class="secao-experiencia caixa" id="experiencia">
             <div class="cabecalho blur-in" id="experiencias">
                 <div>
                     <span class="rotulo">Experiência profissional</span>
                     <h2>Por onde passei</h2>
-                    <p>Do mais recente ao mais antigo. Passe o mouse (ou toque) para abrir cada envelope.</p>
+                    <p>Do mais recente ao mais antigo: experiências que moldaram meu trabalho.</p>
                 </div>
             </div>
-            <div class="envelopes">
-                <article class="envelope blur-in">
-                    <button class="envelope-botao" type="button" aria-expanded="false" aria-controls="carta-gulp">
-                        <span class="envelope-logo envelope-logo-esq" aria-hidden="true">gulp</span>
-                        <span class="envelope-periodo envelope-logo-dir">Dez 2025 – Jul 2026</span>
-                        <span class="envelope-aba" aria-hidden="true"></span>
-                        <span class="envelope-corpo">
-                            <strong class="envelope-empresa">Gulp Digital</strong>
-                            <span class="envelope-cargo">Designer e Social Media</span>
-                        </span>
-                    </button>
-                    <div class="envelope-carta" id="carta-gulp">
-                        <p class="envelope-resumo">Agência de marketing com contas como Portobello, Cliniflex e Sesc.</p>
-                        <ul>
-                            <li>Criativos para Google Ads e Meta Ads</li>
-                            <li>Planejamento estratégico de conteúdo para redes sociais</li>
-                            <li>Landing pages focadas em conversão</li>
-                            <li>E-mail marketing (copy e layout)</li>
-                            <li>Atendimento direto aos clientes</li>
-                        </ul>
+            <div class="experience-stack" data-stack>
+                <article class="experience-card" style="--card-index: 0">
+                    <div class="experience-card__copy blur-in">
+                        <div>
+                            <div class="experience-card__step"><span class="experience-card__dot"
+                                    aria-hidden="true"></span>Dez 2025 – Jul 2026</div>
+                            <h3>Gulp Digital</h3>
+                            <p>Designer e social media em agência de marketing, atendendo Portobello e Cliniflex.
+                            </p>
+                        </div>
+                        <div class="experience-card__bottom">
+                            <strong>Criativos que convertem</strong>
+                            <span>Mídia paga, landing pages e e-mail marketing</span>
+                        </div>
                     </div>
+                    <div class="experience-card__visual">
+                        <div class="experience-card__panel blur-in">
+                            <div class="experience-card__panel-top">
+                                <span class="experience-card__chip experience-card__chip--dark">
+                                    <img src="./img/lotipo-gul.digital.png" alt="" loading="lazy">
+                                </span>
+                                <div><strong>Designer e Social Media</strong><span>Gulp Digital</span></div>
+                            </div>
+                            <ul class="experience-card__rows">
+                                <li>Criativos para Google Ads e Meta Ads</li>
+                                <li>Landing pages focadas em conversão</li>
+                                <li>Planejamento de conteúdo, copy e layout de e-mail</li>
+                            </ul>
+                            <div class="experience-card__tags">
+                                <span>Portobello</span><span>Cliniflex</span>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="experience-card__number" aria-hidden="true">01</span>
+                    <div class="experience-card__dim" aria-hidden="true"></div>
                 </article>
 
-                <article class="envelope blur-in">
-                    <button class="envelope-botao" type="button" aria-expanded="false" aria-controls="carta-koodari">
-                        <span class="envelope-logo envelope-logo-esq" aria-hidden="true">koodari</span>
-                        <span class="envelope-periodo envelope-logo-dir">Dez 2021 – Abr 2025</span>
-                        <span class="envelope-aba" aria-hidden="true"></span>
-                        <span class="envelope-corpo">
-                            <strong class="envelope-empresa">Koodari</strong>
-                            <span class="envelope-cargo">Designer Digital</span>
-                        </span>
-                    </button>
-                    <div class="envelope-carta" id="carta-koodari">
-                        <p class="envelope-resumo">Agência de comunicação e design com contas como Claro, Embratel e streamings.</p>
-                        <ul>
-                            <li>Desdobramento de KVs para campanhas</li>
-                            <li>Direção de arte de banners da Claro e projetos mensais de streaming</li>
-                            <li>Rebranding da Embratel para Claro Empresas</li>
-                            <li>Cadastro e atualização visual de páginas da Claro em CMS</li>
-                        </ul>
+                <article class="experience-card" style="--card-index: 1">
+                    <div class="experience-card__copy blur-in">
+                        <div>
+                            <div class="experience-card__step"><span class="experience-card__dot"
+                                    aria-hidden="true"></span>Dez 2021 – Abr 2025</div>
+                            <h3>Koodari</h3>
+                            <p>Designer digital em agência de comunicação, com foco nas contas Claro e Embratel.</p>
+                        </div>
+                        <div class="experience-card__bottom">
+                            <strong>3 anos e 4 meses de casa</strong>
+                            <span>Grandes marcas, identidade visual e IA no processo</span>
+                        </div>
                     </div>
+                    <div class="experience-card__visual">
+                        <div class="experience-card__panel blur-in">
+                            <div class="experience-card__panel-top">
+                                <span class="experience-card__chip">
+                                    <img class="experience-card__logo-wide" src="./img/koodari.svg" alt=""
+                                        loading="lazy">
+                                </span>
+                                <div><strong>Designer Digital</strong><span>Koodari</span></div>
+                            </div>
+                            <ul class="experience-card__rows">
+                                <li>Rebranding da Embratel para Claro Empresas</li>
+                                <li>Direção de arte de banners e projetos de streaming da Claro</li>
+                                <li>Desdobramento de KVs e atualização de páginas em CMS</li>
+                            </ul>
+                            <div class="experience-card__tags">
+                                <span>Claro</span><span>Embratel</span><span>Direção de arte</span>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="experience-card__number" aria-hidden="true">02</span>
+                    <div class="experience-card__dim" aria-hidden="true"></div>
                 </article>
 
-                <article class="envelope blur-in">
-                    <button class="envelope-botao" type="button" aria-expanded="false" aria-controls="carta-bloch">
-                        <span class="envelope-logo envelope-logo-esq" aria-hidden="true">bloch</span>
-                        <span class="envelope-periodo envelope-logo-dir">Abr 2021 – Nov 2021</span>
-                        <span class="envelope-aba" aria-hidden="true"></span>
-                        <span class="envelope-corpo">
-                            <strong class="envelope-empresa">Clínica Bloch</strong>
-                            <span class="envelope-cargo">Designer e Social Media</span>
-                        </span>
-                    </button>
-                    <div class="envelope-carta" id="carta-bloch">
-                        <p class="envelope-resumo">Clínica de dermatologia clínica, cirúrgica e estética.</p>
-                        <ul>
-                            <li>Gestão e criação de conteúdo para redes sociais</li>
-                            <li>Produção e edição de vídeos focados em alcance e engajamento</li>
-                            <li>Visual alinhado à identidade da clínica</li>
-                        </ul>
+                <article class="experience-card" style="--card-index: 2">
+                    <div class="experience-card__copy blur-in">
+                        <div>
+                            <div class="experience-card__step"><span class="experience-card__dot"
+                                    aria-hidden="true"></span>Abr 2021 – Nov 2021</div>
+                            <h3>Clínica Bloch</h3>
+                            <p>Designer e social media em clínica de dermatologia clínica, cirúrgica e estética.</p>
+                        </div>
+                        <div class="experience-card__bottom">
+                            <strong>Primeira experiência em design</strong>
+                            <span>Conteúdo, vídeo e identidade visual</span>
+                        </div>
                     </div>
+                    <div class="experience-card__visual">
+                        <div class="experience-card__panel blur-in">
+                            <div class="experience-card__panel-top">
+                                <span class="experience-card__chip">
+                                    <img src="./img/Logo BLoch 1.png" alt="" loading="lazy">
+                                </span>
+                                <div><strong>Designer e Social Media</strong><span>Clínica Bloch</span></div>
+                            </div>
+                            <ul class="experience-card__rows">
+                                <li>Gestão e criação de conteúdo para redes sociais</li>
+                                <li>Vídeos com foco em alcance e engajamento</li>
+                                <li>Visual alinhado à identidade da clínica</li>
+                            </ul>
+                            <div class="experience-card__tags">
+                                <span>Social media</span><span>Vídeo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="experience-card__number" aria-hidden="true">03</span>
+                    <div class="experience-card__dim" aria-hidden="true"></div>
                 </article>
             </div>
         </section>
@@ -244,20 +343,24 @@
                     <div class="conteudo">
                         <span class="rotulo">Campanhas Claro, desenvolvidas na Koodari</span>
                         <h3>Desdobramento de KVs para a Claro</h3>
-                        <p>Adaptação de key visuals para banners de site, cards e páginas de streaming (Netflix, Amazon, Disney, Globoplay), com foco nas campanhas de futebol. Participação no rebranding Embratel → Claro Empresas.</p>
+                        <p>Adaptação de key visuals para banners de site, cards e páginas de streaming (Netflix, Amazon,
+                            Disney, Globoplay), com foco nas campanhas de futebol. Participação no rebranding Embratel →
+                            Claro Empresas.</p>
                         <div class="projeto-tags" aria-label="Ferramentas e competências">
                             <span>Photoshop</span><span>Illustrator</span><span>CMS</span><span>Direção de arte</span>
                         </div>
                         <a href="#galeria" class="btn">
                             <span class="btn__label" data-roll>Ver KVs</span>
                             <span class="btn__icon" aria-hidden="true">
-                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
-                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                        stroke-linecap="round" stroke-linejoin="round"/>
+                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
-                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
-                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                        stroke-linecap="round" stroke-linejoin="round"/>
+                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
                             </span>
                             <span class="btn__shine" aria-hidden="true"></span>
@@ -272,20 +375,23 @@
                     <div class="conteudo">
                         <span class="rotulo">Cliente da Gulp</span>
                         <h3>Cliniflex</h3>
-                        <p>Planejamento estratégico de posts, artes para redes sociais, banners para o e-commerce e criativos de campanhas de ads.</p>
+                        <p>Planejamento estratégico de posts, artes para redes sociais, banners para o e-commerce e
+                            criativos de campanhas de ads.</p>
                         <div class="projeto-tags" aria-label="Ferramentas e competências">
                             <span>Social media</span><span>Ads</span><span>E-commerce</span>
                         </div>
                         <a href="#galeria" class="btn">
                             <span class="btn__label" data-roll>Ver projeto</span>
                             <span class="btn__icon" aria-hidden="true">
-                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
-                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                        stroke-linecap="round" stroke-linejoin="round"/>
+                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
-                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
-                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                        stroke-linecap="round" stroke-linejoin="round"/>
+                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
                             </span>
                             <span class="btn__shine" aria-hidden="true"></span>
@@ -295,26 +401,29 @@
 
                 <article class="historia blur-in">
                     <div class="foto">
-                        <img src="./img/instagram-villatrade-feed-aplicacao-por-segmento.jpg"
+                        <img src="./img site/card pardus/arte-projeto pardus.png"
                             alt="Peça de comunicação digital usada como imagem ilustrativa" loading="lazy">
                     </div>
                     <div class="conteudo">
                         <span class="rotulo">Projeto autoral</span>
                         <h3>Pardus: identidade visual e site</h3>
-                        <p>Miniguide de marca completo e o site da Pardus, unindo identidade visual, web design e código front-end.</p>
+                        <p>Miniguide de marca completo e o site da Pardus, unindo identidade visual, web design e código
+                            front-end.</p>
                         <div class="projeto-tags" aria-label="Ferramentas e competências">
                             <span>Branding</span><span>Web design</span><span>HTML/CSS/JS</span>
                         </div>
                         <a href="#galeria" class="btn">
                             <span class="btn__label" data-roll>Ver projeto</span>
                             <span class="btn__icon" aria-hidden="true">
-                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
-                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                        stroke-linecap="round" stroke-linejoin="round"/>
+                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
-                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
-                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.6"
-                                        stroke-linecap="round" stroke-linejoin="round"/>
+                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
                             </span>
                             <span class="btn__shine" aria-hidden="true"></span>
@@ -336,61 +445,71 @@
 
             <div class="galeria">
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/post-selo-limao-precisao-cirurgica.jpg" alt="Post de campanha do Selo Limão" loading="lazy">
+                    <img src="/03-atividade-portfólio/img/img-imobiliaria-selo-limão.png"
+                        alt="Post de campanha do Selo Limão" loading="lazy">
                     <span class="numero">01/10</span><span class="titulo">Selo Limão</span>
                     <span class="descricao">Social, ads e planejamento</span>
                     <span class="etiqueta etiqueta-cliente">Cliente</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/carrossel-selo-limao-comprar-imovel-a-dois.jpg" alt="Peça de comunicação imobiliária usada como imagem ilustrativa para Arauma" loading="lazy">
+                    <img src="./img/carrossel-selo-limao-comprar-imovel-a-dois.jpg"
+                        alt="Peça de comunicação imobiliária usada como imagem ilustrativa para Arauma" loading="lazy">
                     <span class="numero">02/10</span><span class="titulo">Arauma</span>
                     <span class="descricao">Gestão de redes e banners de site e fóruns</span>
                     <span class="etiqueta etiqueta-cliente">Cliente</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/criativo-casa-aragon-01.jpg" alt="Criativo de redes sociais da Casa Aragon" loading="lazy">
+                    <img src="./img/criativo-casa-aragon-01.jpg" alt="Criativo de redes sociais da Casa Aragon"
+                        loading="lazy">
                     <span class="numero">03/10</span><span class="titulo">Casa Aragon</span>
                     <span class="descricao">Conteúdo para social media</span>
                     <span class="etiqueta etiqueta-cliente">Cliente</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/instagram-villatrade-feed-aplicacao-por-segmento.jpg" alt="Publicação para redes sociais da Villa Trade" loading="lazy">
+                    <img src="./img/instagram-villatrade-feed-aplicacao-por-segmento.jpg"
+                        alt="Publicação para redes sociais da Villa Trade" loading="lazy">
                     <span class="numero">04/10</span><span class="titulo">Villa Trade</span>
                     <span class="descricao">Criação de conteúdo para redes sociais</span>
                     <span class="etiqueta etiqueta-cliente">Cliente</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/carrossel-selo-limao-bairro-importa.jpg" alt="Arte de e-mail marketing usada como imagem ilustrativa" loading="lazy">
+                    <img src="./img/carrossel-selo-limao-bairro-importa.jpg"
+                        alt="Arte de e-mail marketing usada como imagem ilustrativa" loading="lazy">
                     <span class="numero">05/10</span><span class="titulo">Portobello e Porto Imperial</span>
                     <span class="descricao">Criação de e-mail marketing</span>
                     <span class="etiqueta etiqueta-cliente">Cliente</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/banner-cliniflex-desktop.jpg" alt="Banner de landing page usado como imagem ilustrativa" loading="lazy">
+                    <img src="./img/banner-cliniflex-desktop.jpg"
+                        alt="Banner de landing page usado como imagem ilustrativa" loading="lazy">
                     <span class="numero">06/10</span><span class="titulo">Countryline</span>
                     <span class="descricao">Landing page e comunicação digital</span>
                     <span class="etiqueta etiqueta-cliente">Cliente</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/criativo-selfbuy-campanha-carencia-02.jpg" alt="Criativo de campanha para anúncios da Selfbuy" loading="lazy">
+                    <img src="./img/criativo-selfbuy-campanha-carencia-02.jpg"
+                        alt="Criativo de campanha para anúncios da Selfbuy" loading="lazy">
                     <span class="numero">07/10</span><span class="titulo">Criativos de ads</span>
                     <span class="descricao">Selfbuy, Ultrassom, GTIM e Bluesensor</span>
                     <span class="etiqueta etiqueta-cliente">Cliente</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/03-instagram-villatrade-feed-autoridade-da-marca.jpg" alt="Composição gráfica usada como imagem ilustrativa de animação vetorial" loading="lazy">
+                    <img src="./img/03-instagram-villatrade-feed-autoridade-da-marca.jpg"
+                        alt="Composição gráfica usada como imagem ilustrativa de animação vetorial" loading="lazy">
                     <span class="numero">08/10</span><span class="titulo">Animação vetorial</span>
                     <span class="descricao">Exploração autoral de formas e movimento</span>
                     <span class="etiqueta etiqueta-autoral">Autoral</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/bate-e-volta.png" alt="Peça gráfica usada como imagem ilustrativa de pôster e diagramação" loading="lazy">
+                    <img src="./img/bate-e-volta.png"
+                        alt="Peça gráfica usada como imagem ilustrativa de pôster e diagramação" loading="lazy">
                     <span class="numero">09/10</span><span class="titulo">Pôster e diagramação</span>
                     <span class="descricao">Composição gráfica e editorial</span>
                     <span class="etiqueta etiqueta-autoral">Autoral</span>
                 </article>
                 <article class="cartao blur-in" tabindex="0">
-                    <img src="./img/sao-roque.jpg" alt="Imagem de vídeo usada como referência para edição audiovisual" loading="lazy">
+                    <img src="./img/sao-roque.jpg" alt="Imagem de vídeo usada como referência para edição audiovisual"
+                        loading="lazy">
                     <span class="numero">10/10</span><span class="titulo">Edição de vídeo</span>
                     <span class="descricao">Montagem para conteúdo digital</span>
                     <span class="etiqueta etiqueta-autoral">Autoral</span>
@@ -406,17 +525,385 @@
 
 
 
+        <section class="secao-ferramentas caixa" id="ferramentas">
+            <div class="cabecalho blur-in">
+                <div>
+                    <span class="rotulo">Ferramentas</span>
+                    <h2>O que uso no dia a dia</h2>
+                    <p>Design, vídeo, IA e código: do layout ao site no ar.</p>
+                </div>
+            </div>
+            <div class="ferramentas blur-in">
+                <div class="marquee" data-marquee data-speed="45">
+                    <div class="marquee__track">
+                        <ul class="marquee__group">
+                            <li class="marquee__ferramenta" data-sigla="Ps">Photoshop</li>
+                            <li class="marquee__ferramenta" data-sigla="Ai">Illustrator</li>
+                            <li class="marquee__ferramenta" data-sigla="An">Animate</li>
+                            <li class="marquee__ferramenta" data-sigla="Pr">Premiere</li>
+                            <li class="marquee__ferramenta" data-sigla="Cv">Canva</li>
+                            <li class="marquee__ferramenta" data-sigla="Cc">CapCut</li>
+                            <li class="marquee__ferramenta" data-sigla="Ml">Mlabs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="marquee marquee--reverse" data-marquee data-speed="40">
+                    <div class="marquee__track">
+                        <ul class="marquee__group">
+                            <li class="marquee__ferramenta" data-sigla="GP">ChatGPT</li>
+                            <li class="marquee__ferramenta" data-sigla="Ge">Gemini</li>
+                            <li class="marquee__ferramenta" data-sigla="Cl">Claude</li>
+                            <li class="marquee__ferramenta" data-sigla="Ma">Manus</li>
+                            <li class="marquee__ferramenta" data-sigla="Fm">Figma Make</li>
+                            <li class="marquee__ferramenta" data-sigla="Lv">Lovable</li>
+                            <li class="marquee__ferramenta" data-sigla="Ag">Antigravity</li>
+                            <li class="marquee__ferramenta" data-sigla="&lt;/&gt;">HTML, CSS e JS</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-reco caixa" id="recomendacoes">
+            <div class="cabecalho blur-in">
+                <div>
+                    <span class="rotulo">Recomendações</span>
+                    <h2>O que dizem sobre meu trabalho</h2>
+                    <p>Palavras de quem já trabalhou comigo.</p>
+                </div>
+                <span class="dica">Arraste para o lado</span>
+            </div>
+            <!-- ATENÇÃO: textos, nomes, empresas e cargos abaixo são MODELOS. Troque por recomendações reais. -->
+            <div class="reco blur-in" data-reco tabindex="0" role="region"
+                aria-label="Recomendações de clientes e gestores">
+                <div class="reco__track">
+                    <article class="reco-card" style="--y: -10%; --r: 4deg">
+                        <div class="reco-card__topo">
+                            <h3 class="reco-card__nome"><span>Nome</span><span>Sobrenome</span></h3>
+                            <p class="reco-card__empresa">Empresa</p>
+                        </div>
+                        <p class="reco-card__texto">Escreva aqui uma recomendação real: o que você entregou, como foi
+                            trabalhar com você e qual foi o resultado.</p>
+                        <div class="reco-card__autor">
+                            <span class="reco-card__avatar"
+                                aria-hidden="true">NS</span><!-- foto: <span class="reco-card__avatar"><img src="./img/pessoa.jpg" alt=""></span> -->
+                            <span class="reco-card__cargo">Cargo</span>
+                            <span class="reco-card__aspas" aria-hidden="true">&rdquo;</span>
+                        </div>
+                    </article>
+                    <article class="reco-card" style="--y: 10%; --r: -4deg">
+                        <div class="reco-card__topo">
+                            <h3 class="reco-card__nome"><span>Nome</span><span>Sobrenome</span></h3>
+                            <p class="reco-card__empresa">Empresa</p>
+                        </div>
+                        <p class="reco-card__texto">Peça a um gestor ou cliente 2 ou 3 frases sobre prazo, qualidade das
+                            peças e comunicação.</p>
+                        <div class="reco-card__autor">
+                            <span class="reco-card__avatar"
+                                aria-hidden="true">NS</span><!-- foto: <span class="reco-card__avatar"><img src="./img/pessoa.jpg" alt=""></span> -->
+                            <span class="reco-card__cargo">Cargo</span>
+                            <span class="reco-card__aspas" aria-hidden="true">&rdquo;</span>
+                        </div>
+                    </article>
+                    <article class="reco-card reco-card--laranja" style="--y: 10%; --r: 2deg">
+                        <svg class="reco-card__linha" viewBox="0 0 544 181" preserveAspectRatio="none"
+                            aria-hidden="true" focusable="false">
+                            <path pathLength="1"
+                                d="M.5 13.892C87.904-4.293 171.666-7.93 189.875 28.44c21.851 47.28-116.538 54.554-112.897 90.923 3.642 43.643 91.41 69.268 142.031 50.917 77.753-28.186 116.539-134.567 189.375-130.93 69.195 3.637 131.105 94.561 94.687 130.93s-69.194-36.369-14.567-80.012c12.079-9.638 39.914-32.37 54.627-46.19" />
+                        </svg>
+                        <div class="reco-card__topo">
+                            <h3 class="reco-card__nome"><span>Nome</span><span>Sobrenome</span></h3>
+                            <p class="reco-card__empresa">Empresa</p>
+                        </div>
+                        <p class="reco-card__texto">Frases curtas e com resultado concreto funcionam melhor: números,
+                            prazos e o que mudou no projeto.</p>
+                        <div class="reco-card__autor">
+                            <span class="reco-card__avatar"
+                                aria-hidden="true">NS</span><!-- foto: <span class="reco-card__avatar"><img src="./img/pessoa.jpg" alt=""></span> -->
+                            <span class="reco-card__cargo">Cargo</span>
+                            <span class="reco-card__aspas" aria-hidden="true">&rdquo;</span>
+                        </div>
+                    </article>
+                    <article class="reco-card" style="--y: 9%; --r: -5deg">
+                        <div class="reco-card__topo">
+                            <h3 class="reco-card__nome"><span>Nome</span><span>Sobrenome</span></h3>
+                            <p class="reco-card__empresa">Empresa</p>
+                        </div>
+                        <p class="reco-card__texto">Use recomendações do LinkedIn, com a autorização da pessoa, ou
+                            depoimentos que clientes já enviaram.</p>
+                        <div class="reco-card__autor">
+                            <span class="reco-card__avatar"
+                                aria-hidden="true">NS</span><!-- foto: <span class="reco-card__avatar"><img src="./img/pessoa.jpg" alt=""></span> -->
+                            <span class="reco-card__cargo">Cargo</span>
+                            <span class="reco-card__aspas" aria-hidden="true">&rdquo;</span>
+                        </div>
+                    </article>
+                    <article class="reco-card" style="--y: -11%; --r: 5deg">
+                        <div class="reco-card__topo">
+                            <h3 class="reco-card__nome"><span>Nome</span><span>Sobrenome</span></h3>
+                            <p class="reco-card__empresa">Empresa</p>
+                        </div>
+                        <p class="reco-card__texto">Se tiver prints de elogios, transforme em texto aqui e cite nome,
+                            empresa e cargo.</p>
+                        <div class="reco-card__autor">
+                            <span class="reco-card__avatar"
+                                aria-hidden="true">NS</span><!-- foto: <span class="reco-card__avatar"><img src="./img/pessoa.jpg" alt=""></span> -->
+                            <span class="reco-card__cargo">Cargo</span>
+                            <span class="reco-card__aspas" aria-hidden="true">&rdquo;</span>
+                        </div>
+                    </article>
+                    <article class="reco-card reco-card--laranja" style="--y: -10%; --r: 3deg">
+                        <svg class="reco-card__linha" viewBox="0 0 544 181" preserveAspectRatio="none"
+                            aria-hidden="true" focusable="false">
+                            <path pathLength="1"
+                                d="M.5 13.892C87.904-4.293 171.666-7.93 189.875 28.44c21.851 47.28-116.538 54.554-112.897 90.923 3.642 43.643 91.41 69.268 142.031 50.917 77.753-28.186 116.539-134.567 189.375-130.93 69.195 3.637 131.105 94.561 94.687 130.93s-69.194-36.369-14.567-80.012c12.079-9.638 39.914-32.37 54.627-46.19" />
+                        </svg>
+                        <div class="reco-card__topo">
+                            <h3 class="reco-card__nome"><span>Nome</span><span>Sobrenome</span></h3>
+                            <p class="reco-card__empresa">Empresa</p>
+                        </div>
+                        <p class="reco-card__texto">Troque textos, nomes, empresas e cargos. Deixe de 5 a 8 cartões para
+                            o carrossel ficar cheio.</p>
+                        <div class="reco-card__autor">
+                            <span class="reco-card__avatar"
+                                aria-hidden="true">NS</span><!-- foto: <span class="reco-card__avatar"><img src="./img/pessoa.jpg" alt=""></span> -->
+                            <span class="reco-card__cargo">Cargo</span>
+                            <span class="reco-card__aspas" aria-hidden="true">&rdquo;</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-freela caixa" id="freela">
+            <div class="freela blur-in">
+                <div class="freela__conteudo">
+                    <ul class="freela__status" aria-label="Disponibilidade">
+                        <li>Disponível para freelas</li>
+                        <li>Respondo em até 24h</li>
+                    </ul>
+                    <span class="freela__rotulo">// Tem um briefing? Ou só uma ideia?</span>
+                    <h2 class="freela__titulo blur-title" aria-label="Vamos tirar o seu projeto do papel?">
+                        <span aria-hidden="true"><span class="word" style="--i: 0">Vamos</span> <span class="word"
+                                style="--i: 1">tirar</span> <span class="word" style="--i: 2">o</span> <span
+                                class="word" style="--i: 3">seu</span></span>
+                        <strong aria-hidden="true"><span class="word" style="--i: 4">projeto</span> <span class="word"
+                                style="--i: 5">do</span> <span class="word" style="--i: 6">papel?</span></strong>
+                    </h2>
+                    <p class="freela__texto">Atendo marcas, agências e pessoas que precisam de identidade visual, redes
+                        sociais, landing pages, sites e vídeo. Me conta o que você precisa e eu volto com prazo e
+                        proposta.</p>
+                    <ul class="freela__servicos" aria-label="Serviços">
+                        <li>Identidade visual</li>
+                        <li>Social media</li>
+                        <li>Landing pages</li>
+                        <li>Criativos para ads</li>
+                        <li>Edição de vídeo</li>
+                        <li>Sites com código e IA</li>
+                    </ul>
+                    <div class="freela__acoes">
+                        <a href="https://wa.me/5511977252876?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto."
+                            class="btn btn--escuro" target="_blank" rel="noopener">
+                            <span class="btn__label" data-roll>Chamar no WhatsApp</span>
+                            <span class="btn__icon" aria-hidden="true">
+                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            <span class="btn__shine" aria-hidden="true"></span>
+                        </a>
+                        <a href="mailto:henriqud55@gmail.com?subject=Projeto%20freelance" class="btn btn--claro">
+                            <span class="btn__label" data-roll>Enviar e-mail</span>
+                            <span class="btn__icon" aria-hidden="true">
+                                <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                                    focusable="false">
+                                    <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            <span class="btn__shine" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                </div>
+                <aside class="freela__painel" aria-label="Como funciona">
+                    <span class="freela__rotulo">// Como funciona</span>
+                    <ol class="freela__passos">
+                        <li><span>01</span>
+                            <div><strong>Briefing</strong>
+                                <p>Você me conta o objetivo, o prazo e as referências.</p>
+                            </div>
+                        </li>
+                        <li><span>02</span>
+                            <div><strong>Proposta</strong>
+                                <p>Escopo, prazo e valor combinados antes de começar.</p>
+                            </div>
+                        </li>
+                        <li><span>03</span>
+                            <div><strong>Entrega</strong>
+                                <p>Arquivos finais organizados, com ajustes combinados.</p>
+                            </div>
+                        </li>
+                    </ol>
+                    <div class="freela__rodape">
+                        <div><small>// Baseado em</small><strong>São Paulo, Brasil</strong></div>
+                        <div><small>Horário local</small><strong><time data-hora-sp>--:--:--</time></strong></div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
     </main>
 
     <footer class="rodape caixa" id="sobre">
-        <strong>EXPLORA</strong>
-        <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae laudantium consequuntur minima mollitia ad
-            dicta asperiores at tempora rerum aliquid cumque delectus iusto sunt vel earum quos, accusamus in
-            atque?</span>
-        <span>&copy; Pedro Henrique| 2026</span>
+        <div class="rodape__principal">
+            <div class="rodape__chamada">
+                <span class="rodape__rotulo">Web design · identidade visual · movimento</span>
+                <h2>Ideias boas merecem uma presença digital à altura<span>.</span></h2>
+            </div>
+            <div class="rodape__acao">
+                <p>Do primeiro rascunho ao site publicado: design, código e cuidado em cada detalhe.</p>
+                <a class="btn btn--claro rodape__botao" href="#projetos">
+                    <span class="btn__label" data-roll>Explorar projetos</span>
+                    <span class="btn__icon" aria-hidden="true">
+                        <svg class="arrow arrow--main" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                            focusable="false">
+                            <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <svg class="arrow arrow--clone" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                            focusable="false">
+                            <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                    <span class="btn__shine" aria-hidden="true"></span>
+                </a>
+            </div>
+        </div>
+        <div class="rodape__links">
+            <div class="rodape__links-grupo">
+                <h3 class="rodape__links-titulo">Navegação</h3>
+                <nav class="rodape__nav" aria-label="Navegação do rodapé">
+                    <a href="#inicio">Início</a>
+                    <a href="#experiencias">Experiência</a>
+                    <a href="#projetos">Projetos</a>
+                    <a href="#galeria">Galeria</a>
+                    <a href="#recomendacoes">Recomendações</a>
+                    <a href="#freela">Freelas</a>
+                </nav>
+            </div>
+            <div class="rodape__links-grupo rodape__links-contato">
+                <h3 class="rodape__links-titulo">Contato e redes</h3>
+                <nav class="rodape__redes" aria-label="Contato e redes sociais">
+                <a class="rodape__rede rodape__rede--principal"
+                    href="mailto:henriqud55@gmail.com?subject=Vamos%20conversar">
+                    <span class="rodape__icone-caixa" aria-hidden="true">
+                        <svg class="rodape__icone" viewBox="0 0 24 24" fill="none" aria-hidden="true"
+                            focusable="false">
+                            <rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor"
+                                stroke-width="1.7" />
+                            <path d="m4.5 7 7.5 6 7.5-6" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                    <span class="rodape__email-visivel">henriqud55@gmail.com</span>
+                    <span class="rodape__rede-seta" aria-hidden="true">↗</span>
+                </a>
+                <a class="rodape__rede rodape__rede--principal" href="https://www.behance.net/pedrocosta58"
+                    target="_blank" rel="noopener noreferrer">
+                    <span class="rodape__icone-caixa" aria-hidden="true">
+                        <svg class="rodape__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <text x="1" y="17" fill="currentColor" font-family="Arial, sans-serif" font-size="16"
+                                font-weight="700" letter-spacing="-1">Be</text>
+                            <path d="M15.5 6.5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                    Behance<span class="rodape__rede-seta" aria-hidden="true">↗</span>
+                </a>
+                <a class="rodape__rede rodape__rede--principal"
+                    href="https://www.linkedin.com/in/pedro-henrique-da-costa-viana/" target="_blank"
+                    rel="noopener noreferrer">
+                    <span class="rodape__icone-caixa" aria-hidden="true">
+                        <svg class="rodape__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M5 9h3v10H5zM6.5 4.5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM10 9h2.9v1.4a3.2 3.2 0 0 1 2.9-1.6c2.6 0 3.2 1.7 3.2 4V19h-3v-5.5c0-1.3-.1-2.7-1.7-2.7s-2 1.3-2 2.6V19h-3V9Z"
+                                fill="currentColor" />
+                        </svg>
+                    </span>
+                    LinkedIn<span class="rodape__rede-seta" aria-hidden="true">↗</span>
+                </a>
+                <a class="rodape__rede"
+                    href="https://wa.me/5511977252876?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto."
+                    target="_blank" rel="noopener noreferrer">
+                    <span class="rodape__icone-caixa" aria-hidden="true">
+                        <svg class="rodape__icone" viewBox="0 0 24 24" fill="none" aria-hidden="true"
+                            focusable="false">
+                            <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"
+                                stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                            <path d="M9 8.2c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 2 .3.2.5.2.7 0l.7-.7c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5 0 .4-.2 1-.6 1.3-.5.4-1.2.6-2 .4-1.2-.3-2.5-1-3.8-2.3s-2.1-2.5-2.4-3.7c-.2-.8.1-1.5.5-1.8Z"
+                                fill="currentColor" />
+                        </svg>
+                    </span>
+                    WhatsApp<span class="rodape__rede-seta" aria-hidden="true">↗</span>
+                </a>
+                <a class="rodape__rede" href="https://github.com/henriqud55-dotcom" target="_blank"
+                    rel="noopener noreferrer">
+                    <span class="rodape__icone-caixa" aria-hidden="true">
+                        <svg class="rodape__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="m6 5 2.8 1a8.5 8.5 0 0 1 6.4 0L18 5l-.4 3a6.8 6.8 0 0 1 1.4 4.2c0 3.5-2.5 5.6-7 5.6s-7-2.1-7-5.6a6.8 6.8 0 0 1 1.4-4.2L6 5Z"
+                                fill="currentColor" />
+                            <path d="M9 18v1.5M15 18v1.5" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" />
+                            <circle cx="9.5" cy="11.5" r=".7" fill="var(--cor-escuro)" />
+                            <circle cx="14.5" cy="11.5" r=".7" fill="var(--cor-escuro)" />
+                        </svg>
+                    </span>
+                    GitHub<span class="rodape__rede-seta" aria-hidden="true">↗</span>
+                </a>
+                <a class="rodape__rede" href="https://pedrohokage.itch.io/" target="_blank"
+                    rel="noopener noreferrer">
+                    <span class="rodape__icone-caixa" aria-hidden="true">
+                        <svg class="rodape__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <text x="1" y="16.5" fill="currentColor" font-family="Arial, sans-serif" font-size="12"
+                                font-weight="700" letter-spacing="-.5">itch</text>
+                            <circle cx="20" cy="14.5" r="1" fill="currentColor" />
+                        </svg>
+                    </span>
+                    itch.io<span class="rodape__rede-seta" aria-hidden="true">↗</span>
+                </a>
+                </nav>
+            </div>
+        </div>
+        <div class="rodape__base">
+            <a class="rodape__assinatura" href="#inicio" aria-label="Pedro Henrique, início">
+                <img src="./img/logo 02.svg" alt="" width="58" height="58">
+                <span>
+                    <strong>Pedro Henrique</strong>
+                    <span>Designer Digital</span>
+                </span>
+            </a>
+            <span class="rodape__copyright">&copy; 2026 Pedro Henrique</span>
+        </div>
+        <div class="rodape__wordmark-wrap" aria-hidden="true">
+            <div class="rodape__wordmark blur-in" data-text="PEDRO HENRIQUE">PEDRO HENRIQUE</div>
+        </div>
     </footer>
 
     <script src="./reveal.js"></script>
+    <script src="./experience-stack.js"></script>
+    <script src="./marquee.js"></script>
+    <script src="./recomendacoes.js"></script>
     <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
     <script src="./asterisco-3d.js"></script>
     <script>
@@ -428,14 +915,109 @@
 
         window.addEventListener("scroll", atualizarTransparenciaCabecalho, { passive: true });
         atualizarTransparenciaCabecalho();
-        document.querySelectorAll(".envelope-botao").forEach((botao) => {
-            botao.addEventListener("click", () => {
-                const envelope = botao.closest(".envelope");
-                const abrir = botao.getAttribute("aria-expanded") !== "true";
-                botao.setAttribute("aria-expanded", String(abrir));
-                envelope.classList.toggle("aberto", abrir);
+
+        // Abre e fecha o menu em tela cheia no celular.
+        const menuToggle = document.querySelector(".menu-toggle");
+        const menu = document.querySelector("#menu");
+        const linksDeSecao = Array.from(menu.querySelectorAll('a[href^="#"]:not(.btn)'))
+            .map((link) => {
+                const destino = document.querySelector(link.getAttribute("href"));
+                return { link, secao: destino.closest("section, footer") || destino };
+            });
+
+        const marcarLinkAtivo = (ativa) => {
+            if (!ativa) return;
+            linksDeSecao.forEach(({ link, secao }) => {
+                const ativo = secao === ativa.secao;
+                link.classList.toggle("ativo", ativo);
+                if (ativo) {
+                    link.setAttribute("aria-current", "location");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+        };
+
+        const atualizarLinkAtivo = () => {
+            const marcador = window.innerHeight * .4;
+            const secoes = linksDeSecao.map((item) => ({
+                ...item,
+                limites: item.secao.getBoundingClientRect()
+            }));
+            const ativa = secoes.find(({ limites }) => limites.top <= marcador && limites.bottom > marcador)
+                || secoes.filter(({ limites }) => limites.top <= marcador).pop()
+                || secoes[0];
+
+            marcarLinkAtivo(ativa);
+        };
+
+        let navegacaoPeloMenu = false;
+        let temporizadorFimNavegacao;
+        const finalizarNavegacaoPeloMenu = () => {
+            if (!navegacaoPeloMenu) return;
+            navegacaoPeloMenu = false;
+            window.clearTimeout(temporizadorFimNavegacao);
+            atualizarLinkAtivo();
+        };
+        const agendarFimNavegacaoPeloMenu = (atraso) => {
+            window.clearTimeout(temporizadorFimNavegacao);
+            temporizadorFimNavegacao = window.setTimeout(finalizarNavegacaoPeloMenu, atraso);
+        };
+
+        linksDeSecao.forEach((item) => {
+            item.link.addEventListener("click", () => {
+                navegacaoPeloMenu = true;
+                marcarLinkAtivo(item);
+                agendarFimNavegacaoPeloMenu(1500);
             });
         });
+
+        window.addEventListener("scroll", () => {
+            if (navegacaoPeloMenu) {
+                agendarFimNavegacaoPeloMenu(180);
+            } else {
+                atualizarLinkAtivo();
+            }
+        }, { passive: true });
+        window.addEventListener("scrollend", finalizarNavegacaoPeloMenu);
+        window.addEventListener("resize", () => {
+            if (!navegacaoPeloMenu) atualizarLinkAtivo();
+        });
+        window.addEventListener("hashchange", () => {
+            if (!navegacaoPeloMenu) atualizarLinkAtivo();
+        });
+        atualizarLinkAtivo();
+
+        const fecharMenu = () => {
+            cabecalho.classList.remove("menu-aberto");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Abrir menu");
+            document.body.classList.remove("menu-aberto");
+        };
+
+        menuToggle.addEventListener("click", () => {
+            const aberto = cabecalho.classList.toggle("menu-aberto");
+            menuToggle.setAttribute("aria-expanded", String(aberto));
+            menuToggle.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+            document.body.classList.toggle("menu-aberto", aberto);
+        });
+
+        menu.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", fecharMenu);
+        });
+
+        document.addEventListener("keydown", (evento) => {
+            if (evento.key === "Escape") fecharMenu();
+        });
+
+        // Relógio do banner de freelas (horário de São Paulo).
+        const relogios = document.querySelectorAll("[data-hora-sp]");
+        if (relogios.length) {
+            const formato = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit", second: "2-digit" });
+            const atualizarRelogio = () => relogios.forEach((el) => { el.textContent = formato.format(new Date()); });
+            atualizarRelogio();
+            setInterval(atualizarRelogio, 1000);
+        }
     </script>
 </body>
 
